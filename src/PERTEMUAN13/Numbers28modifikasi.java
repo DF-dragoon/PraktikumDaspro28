@@ -16,12 +16,12 @@ public class Numbers28modifikasi {
         }
 
         // =====PERTANYAAN 5=====
-        for (int i = 0; i < myNumbers.length; i++) {
-            System.out.println("Panjang baris ke-" + (i + 1) + ": " + myNumbers[i].length);
-        }
+        // for (int i = 0; i < myNumbers.length; i++) {
+        //     System.out.println("Panjang baris ke-" + (i + 1) + ": " + myNumbers[i].length);
+        // }
 
-        // PERTANYAAN 7
-        // System.out.println(myNumbers.length);
-        // System.out.println(myNumbers[0].length);
+        // =====PERTANYAAN 7=====
+        System.out.println(myNumbers.length);
+        System.out.println(myNumbers[0].length);
     }
 }
