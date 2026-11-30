@@ -25,17 +25,17 @@ public class Bioskop28modifikasi {
 
 
         // =====PERTANYAAN 6=====
-        System.out.println(penonton.length);
-        for (int i = 0; i < penonton.length; i++) {
-            System.out.println("Panjang baris ke-" + (i + 1) + ": " + penonton[i].length);
-        } 
+        // System.out.println(penonton.length);
+        // for (int i = 0; i < penonton.length; i++) {
+        //     System.out.println("Panjang baris ke-" + (i + 1) + ": " + penonton[i].length);
+        // } 
 
 
         // =====PERTANYAAN 7=====
-        // System.out.println(penonton.length);
-        // for (String[] barisPenonton : penonton) {
-        //     System.out.println("Panjang baris: " + barisPenonton.length);
-        // } 
+        System.out.println(penonton.length);
+        for (String[] barisPenonton : penonton) {
+            System.out.println("Panjang baris: " + barisPenonton.length);
+        } 
 
 
         // =====PERTANYAAN 8=====
