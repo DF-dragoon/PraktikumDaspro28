@@ -21,7 +21,7 @@ public class Numbers28modifikasi {
         // }
 
         // =====PERTANYAAN 7=====
-        System.out.println(myNumbers.length);
-        System.out.println(myNumbers[0].length);
+        // System.out.println(myNumbers.length);
+        // System.out.println(myNumbers[0].length);
     }
 }
