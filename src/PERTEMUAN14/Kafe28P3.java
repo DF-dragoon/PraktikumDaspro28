@@ -2,7 +2,7 @@ import java.util.Scanner;
 public class Kafe28P3 {
     public static void main(String[] args) {
         Scanner doni = new Scanner(System.in);
-        Menu();
+        Menu("Andi", true);
 
         // System.out.println("\nMasukkan nomor menu yang ingnin anda pesan: ");
         // int pilihanMenu = doni.nextInt();
@@ -13,12 +13,12 @@ public class Kafe28P3 {
 
         // System.out.println("Total harga untuk pesanan anda: Rp"+totalBayar);
     }
-    public static void Menu() {
-        // System.out.println("SELAMAT DATANG, " + namaPelanggan +"!");
+    public static void Menu(String namaPelanggan, boolean isMember) {
+        System.out.println("SELAMAT DATANG, " + namaPelanggan +"!");
 
-        // if (isMember) {
-        //     System.out.println("ANDA ADALAH MEMBER, DAPATKAN DISKON 10% UNTUK SETIAP PEMBELIAN! ");
-        // }
+        if (isMember) {
+            System.out.println("ANDA ADALAH MEMBER, DAPATKAN DISKON 10% UNTUK SETIAP PEMBELIAN! ");
+        }
         
         System.out.println("==== MENU RESTO CAFE ====");
         System.out.println("1. Kopi Hitam - Rp 15.000");
